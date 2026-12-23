@@ -64,7 +64,7 @@ params:
     # option to specify the title in the homepage
     title: Raj Pathare
     # option to specify the subtitle in the homepage
-    subtitle: I'm a Software Developer, tech geek and a full time learner. It's so nice to see you here!
+    subtitle: I'm a Senior Software Engineer, tech geek and a full time learner. It's so nice to see you here!
     # option to specify image in the homepage
     image: "/images/RajPathare.png" # worker.svg 
     # option to specify the width of the image in the homepage
